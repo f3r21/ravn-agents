@@ -2,7 +2,7 @@
   "name": "ravn-labs",
   "description": "RAVN engineering tools built on the CCAF exam concepts",
   "owner": {
-    "name": "RAVN"
+    "name": "Fernando Ramírez Arredondo"
   },
   "plugins": [
     {
