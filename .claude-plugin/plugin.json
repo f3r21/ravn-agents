@@ -2,7 +2,7 @@
   "name": "ravn-agents",
   "version": "0.1.0",
   "description": "PR reviewer, codebase onboarding and docs-to-tickets for RAVN engineers",
-  "author": { "name": "RAVN" },
+  "author": { "name": "Fernando Ramírez Arredondo" },
   "skills": [
     "./packages/pr-review/skills/",
     "./packages/onboarding/skills/",
